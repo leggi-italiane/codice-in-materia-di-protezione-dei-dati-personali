@@ -169,7 +169,7 @@
 - [Art. 129. · (Elenchi di abbonati)](art-129.md)
 - [Art. 130. · (Comunicazioni indesiderate)](art-130.md)
 - [Art. 131. · (Informazioni ad abbonati e utenti)](art-131.md)
-- [Art. 132. · Conservazione di dati di traffico per altre finalita'](art-132.md)
+- [Art. 132. · (Conservazione di dati di traffico per altre finalita').](art-132.md)
 - [CAPO II INTERNET E RETI TELEMATICHE](altro/chp_XXXVII.md)
 - [Art. 133. · (Codice di deontologia e di buona condotta)](art-133.md)
 - [CAPO III VIDEOSORVEGLIANZA](altro/chp_XXXVIII.md)
