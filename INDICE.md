@@ -232,7 +232,7 @@
 - [Art. 176. · (Soggetti pubblici)](art-176.md)
 - [Art. 177. · (Disciplina anagrafica, dello stato civile e delle liste elettorali)](art-177.md)
 - [Art. 178. · (Disposizioni in materia sanitaria)](art-178.md)
-- [Art. 179. · (Altre modifiche)](art-179.md)
+- [Art. 179. · Altre modifiche](art-179.md)
 - [CAPO II DISPOSIZIONI TRANSITORIE](altro/chp_LIII.md)
 - [Art. 180. · Misure di sicurezza](art-180.md)
 - [Art. 181. · Altre disposizioni transitorie](art-181.md)
