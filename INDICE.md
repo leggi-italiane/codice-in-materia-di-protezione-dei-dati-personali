@@ -156,7 +156,7 @@
 - [Art. 117. · (Affidabilita' e puntualita' nei pagamenti)](art-117.md)
 - [Art. 118. · (Informazioni commerciali)](art-118.md)
 - [Art. 119. · (Dati relativi al comportamento debitorio)](art-119.md)
-- [Art. 120. · (Sinistri)](art-120.md)
+- [Art. 120. · Sinistri](art-120.md)
 - [TITOLO X COMUNICAZIONI ELETTRONICHE CAPO I SERVIZI DI COMUNICAZIONE ELETTRONICA](altro/chp_XXXVI.md)
 - [Art. 121. · (Servizi interessati)](art-121.md)
 - [Art. 122. · (Informazioni raccolte nei riguardi dell'abbonato o dell'utente)](art-122.md)
