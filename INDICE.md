@@ -214,6 +214,7 @@
 - [TITOLO III SANZIONI CAPO I VIOLAZIONI AMMINISTRATIVE](altro/chp_L.md)
 - [Art. 161. · Omessa o inidonea informativa all'interessato](art-161.md)
 - [Art. 162. · Altre fattispecie](art-162.md)
+- [Art. 162-bis. · (Sanzioni in materia di conservazione dei dati di traffico).](art-162-bis.md)
 - [Art. 163. · Omessa o incompleta notificazione](art-163.md)
 - [Art. 164. · Omessa informazione o esibizione al Garante](art-164.md)
 - [Art. 165. · Pubblicazione del provvedimento del Garante](art-165.md)
