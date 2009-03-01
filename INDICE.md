@@ -217,6 +217,7 @@
 - [Art. 162-bis. · (Sanzioni in materia di conservazione dei dati di traffico).](art-162-bis.md)
 - [Art. 163. · Omessa o incompleta notificazione](art-163.md)
 - [Art. 164. · Omessa informazione o esibizione al Garante](art-164.md)
+- [Art. 164-bis. · (Casi di minore gravita' e ipotesi aggravate).](art-164-bis.md)
 - [Art. 165. · Pubblicazione del provvedimento del Garante](art-165.md)
 - [Art. 166. · (Procedimento di applicazione)](art-166.md)
 - [CAPO II ILLECITI PENALI](altro/chp_LI.md)
