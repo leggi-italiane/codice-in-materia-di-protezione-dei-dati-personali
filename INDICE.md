@@ -280,6 +280,7 @@
 - [Art. 2](art-002~3.md)
 - [Art. 3](art-003~3.md)
 - [Art. 4](art-004~3.md)
+- [Art. 4-bis](art-004-bis.md)
 - [Art. 5](art-005~3.md)
 - [Art. 6](art-006~3.md)
 - [Art. 7](art-007~3.md)
