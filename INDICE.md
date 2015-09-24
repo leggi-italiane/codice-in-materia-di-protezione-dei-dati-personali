@@ -228,7 +228,7 @@
 - [Art. 168. · (Falsita' nelle dichiarazioni e notificazioni al Garante)](art-168.md)
 - [Art. 169. · Misure di sicurezza](art-169.md)
 - [Art. 170. · (Inosservanza di provvedimenti del Garante)](art-170.md)
-- [Art. 171. · (Altre fattispecie)](art-171.md)
+- [Art. 171. · (Altre fattispecie).](art-171.md)
 - [Art. 172. · (Pene accessorie)](art-172.md)
 - [TITOLO IV DISPOSIZIONI MODIFICATIVE, ABROGATIVE, TRANSITORIE E FINALI CAPO I DISPOSIZIONI DI MODIFICA](altro/chp_LII.md)
 - [Art. 173. · (Convenzione di applicazione dell'Accordo di Schengen)](art-173.md)
