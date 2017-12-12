@@ -143,6 +143,7 @@
 - [Art. 108. · (Sistema statistico nazionale)](art-108.md)
 - [Art. 109. · (Dati statistici relativi all'evento della nascita)](art-109.md)
 - [Art. 110. · (Ricerca medica, biomedica ed epidemiologica)](art-110.md)
+- [Art. 110-bis. · (Riutilizzo dei dati per finalita' di ricerca scientifica o per scopi statistici).](art-110-bis.md)
 - [TITOLO VIII LAVORO E PREVIDENZA SOCIALE CAPO I PROFILI GENERALI](altro/chp_XXXI.md)
 - [Art. 111. · (Codice di deontologia e di buona condotta)](art-111.md)
 - [Art. 112. · (Finalita' di rilevante interesse pubblico)](art-112.md)
