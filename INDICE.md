@@ -39,7 +39,6 @@
 - [Art. 51. · (Principi generali)](art-051.md)
 - [Art. 52. · (Dati identificativi degli interessati)](art-052.md)
 - [TITOLO II TRATTAMENTI DA PARTE DI FORZE DI POLIZIA CAPO I PROFILI GENERALI](altro/chp_XV.md)
-- [Art. 57. · (Disposizioni di attuazione)](art-057.md)
 - [TITOLO III DIFESA E SICUREZZA DELLO STATO CAPO I PROFILI GENERALI](altro/chp_XVI.md)
 - [Art. 58. · (Trattamenti di dati personali per fini di sicurezza nazionale o difesa).](art-058.md)
 - [TITOLO IV TRATTAMENTI IN AMBITO PUBBLICO CAPO I ACCESSO A DOCUMENTI AMMINISTRATIVI](altro/chp_XVII.md)
