@@ -1,4 +1,4 @@
-## Art. 2-sexies. · (Trattamento di categorie particolari di dati personali necessario per motivi di interesse pubblico rilevante).
+## Art. 2-sexies. · (Trattamento di categorie particolari di dati personali necessario per motivi di interesse pubblico rilevante)
 
 1. I trattamenti delle categorie particolari di dati personali di cui all'articolo 9, paragrafo 1, del Regolamento, necessari per motivi di interesse pubblico rilevante ai sensi del paragrafo 2, lettera g), del medesimo articolo, sono ammessi qualora siano previsti dal diritto dell'Unione europea ovvero, nell'ordinamento interno, da disposizioni di legge o, nei casi previsti dalla legge, di regolamento che specifichino i tipi di dati che possono essere trattati, le operazioni eseguibili e il motivo di interesse pubblico rilevante, nonche' le misure appropriate e specifiche per tutelare i diritti fondamentali e gli interessi dell'interessato.
 
@@ -20,7 +20,7 @@ g) esercizio del mandato degli organi rappresentativi, ivi compresa la loro sosp
 
 h) svolgimento delle funzioni di controllo, indirizzo politico, inchiesta parlamentare o sindacato ispettivo e l'accesso a documenti riconosciuto dalla legge e dai regolamenti degli organi interessati per esclusive finalita' direttamente connesse all'espletamento di un mandato elettivo;
 
-i) attivita' dei soggetti pubblici dirette all'applicazione, anche tramite i loro concessionari, delle disposizioni in materia tributaria e doganale;
+i) attivita' dei soggetti pubblici dirette all'applicazione, anche tramite i loro concessionari, delle disposizioni in materia tributaria e doganale , comprese quelle di prevenzione e contrasto all'evasione fiscale;
 
 l) attivita' di controllo e ispettive;
 

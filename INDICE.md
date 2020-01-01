@@ -16,7 +16,7 @@
 - [art. 2-novies](art-002-novies.md)
 - [Art. 2-decies. · (Inutilizzabilita' dei dati).](art-002-decies.md)
 - [CAPO III (DISPOSIZIONI IN MATERIA DI DIRITTI DELL'INTERESSATO)](altro/chp_III.md)
-- [Art. 2-undecies. · (Limitazioni ai diritti dell'interessato).](art-002-undecies.md)
+- [Art. 2-undecies. · (Limitazioni ai diritti dell'interessato)](art-002-undecies.md)
 - [Art. 2-duodecies. · (Limitazioni per ragioni di giustizia).](art-002-duodecies.md)
 - [Art. 2-terdecies. · (Diritti riguardanti le persone decedute).](art-002-terdecies.md)
 - [CAPO IV (DISPOSIZIONI RELATIVE AL TITOLARE DEL TRATTAMENTO E AL RESPONSABILE DEL TRATTAMENTO)](altro/chp_IV.md)
