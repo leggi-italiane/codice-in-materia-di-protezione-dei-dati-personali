@@ -12,7 +12,7 @@ d) alle attivita' svolte da un soggetto pubblico, diverso dagli enti pubblici ec
 
 e) allo svolgimento delle investigazioni difensive o all'esercizio di un diritto in sede giudiziaria;
 
-f) alla riservatezza dell'identita' del dipendente che segnala ai sensi della legge 30 novembre 2017, n. 179, l'illecito di cui sia venuto a conoscenza in ragione del proprio ufficio.
+f-bis) agli interessi tutelati in materia tributaria e allo svolgimento delle attivita' di prevenzione e contrasto all'evasione fiscale.
 
 2. Nei casi di cui al comma 1, lettera c), si applica quanto previsto dai regolamenti parlamentari ovvero dalla legge o dalle norme istitutive della Commissione d'inchiesta.
 
