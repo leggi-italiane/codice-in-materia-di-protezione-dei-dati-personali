@@ -82,7 +82,7 @@
 - [Art. 107. · (Trattamento di categorie particolari di dati personali).](art-107.md)
 - [Art. 108. · (Sistema statistico nazionale).](art-108.md)
 - [Art. 109. · (Dati statistici relativi all'evento della nascita)](art-109.md)
-- [Art. 110. · (Ricerca medica, biomedica ed epidemiologica).](art-110.md)
+- [Art. 110. · (Ricerca medica, biomedica ed epidemiologica)](art-110.md)
 - [art. 110-bis](art-110-bis.md)
 - [TITOLO VIII TRATTAMENTI NELL'AMBITO DEL RAPPORTO DI LAVORO CAPO I PROFILI GENERALI](altro/chp_XXXII.md)
 - [Art. 111. · (Regole deontologiche per trattamenti nell'ambito del rapporto di lavoro).](art-111.md)
