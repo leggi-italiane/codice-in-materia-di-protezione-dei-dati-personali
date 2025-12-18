@@ -12,7 +12,7 @@
 - [Art. 2-quinquies. · (Consenso del minore in relazione ai servizi della societa' dell'informazione).](art-002-quinquies.md)
 - [art. 2-sexies](art-002-sexies.md)
 - [Art. 2-septies. · (Misure di garanzia per il trattamento dei dati genetici, biometrici e relativi alla salute).](art-002-septies.md)
-- [Art. 2-octies. · (Principi relativi al trattamento di dati relativi a condanne penali e reati).](art-002-octies.md)
+- [Art. 2-octies. · (Principi relativi al trattamento di dati relativi a condanne penali e reati)](art-002-octies.md)
 - [art. 2-novies](art-002-novies.md)
 - [Art. 2-decies. · (Inutilizzabilita' dei dati).](art-002-decies.md)
 - [CAPO III (DISPOSIZIONI IN MATERIA DI DIRITTI DELL'INTERESSATO)](altro/chp_III.md)
