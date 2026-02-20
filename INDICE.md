@@ -21,6 +21,7 @@
 - [Art. 2-terdecies. · (Diritti riguardanti le persone decedute).](art-002-terdecies.md)
 - [CAPO IV (DISPOSIZIONI RELATIVE AL TITOLARE DEL TRATTAMENTO E AL RESPONSABILE DEL TRATTAMENTO)](altro/chp_IV.md)
 - [Art. 2-quaterdecies. · (Attribuzione di funzioni e compiti a soggetti designati).](art-002-quaterdecies.md)
+- [Art. 2-quaterdecies.1. · (Procedura di notifica delle violazioni di dati personali da parte di microimprese).](art-002-quaterdecies.1.md)
 - [Art. 2-quindecies.](art-002-quindecies.md)
 - [art. 2-sex-decies](art-002-sex-decies.md)
 - [Art. 2-septies-decies. · (Organismo nazionale di accreditamento).](art-002-septies-decies.md)
