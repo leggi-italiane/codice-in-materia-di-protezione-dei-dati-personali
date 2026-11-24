@@ -132,6 +132,7 @@
 - [Art. 143. · (Decisione del reclamo)](art-143.md)
 - [Art. 144. · (Segnalazioni)](art-144.md)
 - [Art. 144-bis. · (Revenge porn).](art-144-bis.md)
+- [Art. 144-ter.](art-144-ter.md)
 - [SEZIONE III TUTELA ALTERNATIVA A QUELLA GIURISDIZIONALE \<br>SEZIONE ABROGATA DAL D.LGS. 10 AGOSTO 2018, N. 101](altro/chp_XLVII.md)
 - [CAPO II TUTELA GIURISDIZIONALE](altro/chp_XLVIII.md)
 - [Art. 152. · (Autorita' giudiziaria ordinaria)](art-152.md)
